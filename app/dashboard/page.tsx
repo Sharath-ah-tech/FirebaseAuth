@@ -45,10 +45,10 @@ export default function Dashboard() {
   };
 
   return (
-    <div className="pl-10 bg-white text-black font-bold py-10">
+    <div className="pl-10 bg-white text-black font-bold py-10 text-center">
       <h1 className="font-bold text-center text-3xl">Form</h1><br />
 
-      <form onSubmit={handleSubmit}>
+      <form onSubmit={handleSubmit} className="bg-gray-200 p-10 rounded-lg inline-block">
         <p>Name</p>
         <input
           type="text"

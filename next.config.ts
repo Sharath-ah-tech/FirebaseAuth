@@ -1,7 +1,11 @@
 import type { NextConfig } from "next";
 
-const nextConfig: NextConfig = {
-  /* config options here */
-};
+const nextConfig = {
+  allowedDevOrigins: [
+    '10.173.124.74',
+    'localhost',
+    '192.168.1.5',
+  ],
+}
 
-export default nextConfig;
+module.exports = nextConfig
